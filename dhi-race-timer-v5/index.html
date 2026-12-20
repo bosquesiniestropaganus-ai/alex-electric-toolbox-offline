@@ -7,6 +7,23 @@
 
 .link-panel{padding:12px;margin-bottom:12px;background:#fff;border:1px solid #eadfd6;border-radius:14px}.link-panel .state{margin:0 0 7px}.link-panel small{display:block;margin:4px 0}.link-panel details{font-size:13px}.link-panel summary{padding:5px 0}.link-panel input{flex:1;font-size:12px}.link-panel button{font-size:12px}.link-panel .row{margin:8px 0}.link-panel .row input{flex-basis:55%}#syncConflicts{background:#fff0eb;color:#a03321;padding:10px;border-radius:10px}
 @media(max-width:500px){.link-panel{padding:8px;margin-bottom:8px}.link-panel .state{font-size:11px;padding:6px}.link-panel small{font-size:11px}.link-panel summary{font-size:12px;padding:3px}.link-panel input{min-height:38px}}
+
+/* OLIMPO: role cards — clear reading hierarchy and touch targets. */
+#welcome .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#welcome .role{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;min-height:112px;padding:20px;gap:16px;white-space:normal;text-align:left;box-sizing:border-box}
+#welcome .role .role-icon{display:flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;border-radius:13px;background:rgba(255,255,255,.35);color:inherit;font-size:27px;font-weight:800;line-height:1}
+#welcome .role>span:last-child{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;font-size:24px;font-weight:850;line-height:1.15}
+#welcome .role small{display:block;margin:0;font-size:14px;font-weight:550;line-height:1.4;opacity:1;color:inherit;overflow-wrap:break-word}
+#welcome .role-finish .role-icon{background:rgba(18,92,57,.09)}
+#welcome .admin-entry{min-height:48px;white-space:normal;margin-top:14px;border:1px solid #e4ded7;font-size:15px}
+#welcome .role:focus-visible,#welcome .admin-entry:focus-visible{outline:3px solid #1f1f1f;outline-offset:3px}
+@media(max-width:580px){
+ #welcome .grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ #welcome .role{min-height:94px;padding:16px;gap:13px}
+ #welcome .role .role-icon{flex-basis:44px;width:44px;height:44px;font-size:25px}
+ #welcome .role>span:last-child{font-size:22px;gap:4px}
+ #welcome .role small{font-size:13px}
+}
 </style><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#ff6a00"><meta name="apple-mobile-web-app-capable" content="yes"><!-- Manrope font license
 Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 

@@ -77,4 +77,4 @@ class Handler(BaseHTTPRequestHandler):
 if __name__=="__main__":
     port=int(os.environ.get("PORT","8765"))
     print(f"OLIMPO DHI 5.0 | Puerto {port}",flush=True)
-    ThreadingHTTPServer(("0.0.0.0",port),Handler).serve_forever()
+    ThreadingHTTPServer((os.environ.get("DHI_BIND","0.0.0.0"),port),Handler).serve_forever()
